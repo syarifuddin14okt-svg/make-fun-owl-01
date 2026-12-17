@@ -9,8 +9,8 @@ crooked heart: one lobe huge, the other tiny, with a drip escaping sideways.
 
 Why it wins: the frozen moment is instantly readable (sleepy owl, pouring
 pitcher, milk stream, crooked heart), the half-shut eye and ruffled tufts give
-the owl a lovable drowsy character, and the warm morning-cafe palette keeps
-the gag front and center. Drawn programmatically at 2048x2048 and downscaled
+the owl a lovable drowsy character, and the warm morning-cafe palette (bunting, sunrise window, croissant,
+coffee beans) keeps the gag front and center. Drawn programmatically at 2048x2048 and downscaled
 to a crisp 1024x1024 PNG.
 
 ## How to run
